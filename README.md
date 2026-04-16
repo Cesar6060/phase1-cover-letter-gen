@@ -62,7 +62,7 @@ This project focused on prompt engineering fundamentals:
 
 ## Design decisions
 
-- **Claude over GPT-4** for stronger structured output, better writing tone, and larger context for long resumes.
+- **Claude over GPT-5** for stronger structured output, better writing tone, and larger context for long resumes.
 - **JSON parsing now, tool use in v2** — shipped functional first; migrating to Anthropic tool use for guaranteed schema compliance is the first improvement on the list.
 - **Streamlit over a custom frontend** — this is an AI engineering portfolio piece, not a frontend one. Streamlit lets the Python skill show through without a detour into JavaScript.
 - **Dataclass return type** over raw dict — type safety, IDE autocomplete, and easier to extend than a dict of loose keys.
