@@ -1,0 +1,17 @@
+.env
+venv/
+myresume.*
+job.txt
+samples/
+__pycache__/
+*.pyc
+
+# Claude Code personal overrides
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Streamlit (coming next)
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
