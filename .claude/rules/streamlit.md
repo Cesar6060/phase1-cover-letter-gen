@@ -17,7 +17,7 @@ paths:
   model name, input tokens, output tokens, cost in USD, attempts taken.
 - Use st.session_state for anything persisting across reruns (e.g. most recent result).
 - File uploads: st.file_uploader with max size 10MB via .streamlit/config.toml.
-- Layout: sidebar for project context, main area for input and output.
+- No sidebar — the app is intentionally minimal. Project context lives on the portfolio site, not in-app.
 - Theme: dark mode via .streamlit/config.toml — never hardcode colors in the app.
 - Display style:
   - email_subject as an st.header
